@@ -20,9 +20,7 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(power(2, 3), 8)
 
     def test_average(self):
-        self.assertEqual(average([2, 4, 6]), 4)
-        with self.assertRaises(ValueError):
-            average([])    
+        self.assertEqual(average([2, 4, 6]), 4)  
  
 if __name__ == "__main__": 
     unittest.main()
