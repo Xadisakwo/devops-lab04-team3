@@ -1,5 +1,5 @@
 import unittest 
-from calculator import add, subtract, multiply, divide, power 
+from calculator import add, subtract, multiply, divide, power,average 
  
 class TestCalculator(unittest.TestCase): 
     def test_add(self): 
@@ -17,7 +17,10 @@ class TestCalculator(unittest.TestCase):
             divide(1, 0) 
  
     def test_power(self): 
-        self.assertEqual(power(2, 3), 8) 
+        self.assertEqual(power(2, 3), 8)
+
+    def test_average(self):
+        self.assertEqual(average([2, 4, 6]), 4)    
  
 if __name__ == "__main__": 
     unittest.main()
