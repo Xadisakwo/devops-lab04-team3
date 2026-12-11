@@ -18,9 +18,11 @@ class TestCalculator(unittest.TestCase):
  
     def test_power(self): 
         self.assertEqual(power(2, 3), 8) 
-
+        
     def test_modulo(self):
-        self.assertEqual(modulo(7, 3), 1)
+            self.assertEqual(modulo(7, 3), 1)
+            with self.assertRaises(ValueError):
+                modulo(7, 0)
  
 if __name__ == "__main__": 
     unittest.main()
