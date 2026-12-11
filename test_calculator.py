@@ -20,6 +20,9 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(power(2, 3), 8) 
     def test_percent(self): 
         self.assertEqual(percent([25, 200]), 12.5) 
+        with
+        self.assertRaises(ValueError):
+             percent(25,0)
  
 if __name__ == "__main__": 
     unittest.main()
