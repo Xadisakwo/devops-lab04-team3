@@ -20,7 +20,9 @@ class TestCalculator(unittest.TestCase):
         self.assertEqual(power(2, 3), 8)
 
     def test_maximum(self):
-       (maximum): self.assertEqual(maximum([3, 9, 4]), 9)
+        self.assertEqual(maximum([3, 9, 4]), 9)
+        with self.assertRaises(ValueError):
+            maximum([])
 
 if __name__ == "__main__": 
     unittest.main() 
