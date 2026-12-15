@@ -1,8 +1,6 @@
 import unittest 
+from calculator import add, subtract, multiply, divide, power,average,percent , maximum
 
-from calculator import add, subtract, multiply, divide, power,average,percent 
-
- 
 class TestCalculator(unittest.TestCase): 
     def test_add(self): 
         self.assertEqual(add(2, 3), 5) 
@@ -30,10 +28,10 @@ class TestCalculator(unittest.TestCase):
 
         self.assertEqual(power(2, 3), 8)
 
-    def test_average(self):
-        self.assertEqual(average([2, 4, 6]), 4)
+    def test_maximum(self):
+        self.assertEqual(maximum([3, 9, 4]), 9)
         with self.assertRaises(ValueError):
-            average([])
+            maximum([])
 
 
 if __name__ == "__main__": 

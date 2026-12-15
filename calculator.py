@@ -23,6 +23,12 @@ def percent(part, whole):
 
     return a ** b
 
+
+def maximum(numbers):
+    if len(numbers) == 0:
+        raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
+    return max(numbers)
+    
 def average(numbers):
  if len(numbers) == 0:
     raise ValueError("ต้องมีตัวเลขอย่างน้อย 1 ตัว")
